@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unblora</title>
+    <link rel="shortcut icon" href="/logo/unblora-bg-lgo.png" type="image/x-icon">
+    <meta property="og:title" content="Home | Unblora" />
+    <meta property="og:url" content="https://unblora.netlify.app/" />
+    <meta property="og:description" content="✨The only key to unlock the web!!" />
+    <meta name="theme-color" content="#295EF2">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.clouds.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            font-family: 'Inter', sans-serif;
+        }
+
+        #vanta-bg {
+            width: 100vw;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+
+        .content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1;
+            color: #FFE6C7;
+            text-align: center;
+            text-shadow: 0 0 6px #000000, 0 0 12px #EAA44E;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            padding: 2em 3em;
+            border-radius: 12px;
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            max-width: 90%;
+            width: 550px;
+            box-sizing: border-box;
+        }
+
+        .content h2 {
+            margin-top: 0;
+            font-size: clamp(1.5rem, 5vw, 2.2rem);
+            margin-bottom: 1em;
+        }
+
+        .features-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: clamp(0.9rem, 2.5vw, 1rem);
+            text-align: left;
+        }
+
+        .features-list li {
+            margin-bottom: 0.75em;
+            padding-left: 1.75em;
+            position: relative;
+        }
+
+        .features-list li::before {
+            content: '✨'; 
+            position: absolute;
+            left: 0;
+            top: 0.05em;
+            color: #EAA44E;
+            text-shadow: none;
+        }
+    </style>
+</head>
+<body>
+    <div id="vanta-bg"></div>
+    <div class="content">
+        <h2>What We Offer</h2>
+        <ul class="features-list">
+            <li>Games — updated weekly</li>
+            <li>AI tools and bots</li>
+            <li>Apps</li>
+            <li>Enhanced player options</li>
+            <li>Helpful and engaging community</li>
+            <li>Movies and TV shows</li>
+            <li>Multiple types of proxies</li>
+            <li>Safe and secure</li>
+            <li>A stash of links</li>
+            <li>Tons of files and docs (games, proxies, etc.)</li>
+            <li>Over 20+ different and fast Proxies - leaks</li>
+            <li>A massive amount of unblocked games</li>
+            <li>Link dispenser - coming soon</li>
+        </ul>
+    </div>
+
+    <script>
+        VANTA.CLOUDS({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            skyColor: 0x664eea,
+            cloudColor: 0xffffff,
+            cloudShadowColor: 0x4d3d99,
+            sunColor: 0xeaa44e,
+            sunGlareColor: 0xffdca8,
+            sunlightColor: 0xffc36b,
+            speed: 1.20
+        });
+    </script>
+</body>
+</html>
